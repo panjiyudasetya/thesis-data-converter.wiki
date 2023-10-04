@@ -1,7 +1,8 @@
-# Description
+# Metabase Data Collection
+## Description
 This section describes the data that are collected from Metabase in more detail.
 
-# Users
+## Users
 It contains the list of users who have social phobia and their therapists.
 
 | Column | Description |
@@ -12,7 +13,7 @@ It contains the list of users who have social phobia and their therapists.
 | `end_time` | The date of when the last treatment occurred |
 | `no_of_registrations` | Number of custom tracker's registrations |
 
-# Communications
+## Communications
 It contains the communication data that belongs to the user.
 
 | Column | Description |
@@ -22,7 +23,7 @@ It contains the communication data that belongs to the user.
 | `call_made` | True if an audio/video call is made at least once a day |
 | `chat_msg_sent` | True if the therapist sent chat messages at least once a day |
 
-# Custom trackers
+## Custom trackers
 It contains the list of measurements of the social phobia belonging to the user.
 
 | Column | Description |
@@ -40,7 +41,7 @@ The list of custom tracker names is described in the following table.
 | `measure_avoidance` | Tracker to measure client's avoidances |
 | `measure_safety_behaviour` | Tracker to measure client's safety behaviors |
 
-# Diary entries
+## Diary entries
 It contains the list of the dates when the user made diary entry registrations.
 
 | Column | Description |
@@ -48,7 +49,7 @@ It contains the list of the dates when the user made diary entry registrations.
 | `client_id` | Encrypted client ID who has social phobia |
 | `start_time` | Timestamp of when diary entry is registered |
 
-# Notifications
+## Notifications
 It contains the list of the notification dates when the reminder to fill in a thought record/diary entry is active.
 
 | Column | Description |
@@ -64,7 +65,7 @@ The list of notification types is described in the following table.
 | `gscheme_log` | Refers to reminder activation for thought record registration |
 | `diary_entry_log` | Refers to reminder activation for diary entry registration |
 
-# Planned events
+## Planned events
 It contains the list of the recurrent planned events that belong to the user.
 
 | Column | Description |
@@ -77,7 +78,7 @@ It contains the list of the recurrent planned events that belong to the user.
 | `end_time` | Date of when the last recurrent planned event is scheduled |
 | `terminated_time` | Date of when the recurrent planned event is terminated |
 
-# Planned events' reflections
+## Planned events' reflections
 It contains the list of the planned events' reflections that belong to the user.
 
 | Column | Description |
@@ -86,7 +87,7 @@ It contains the list of the planned events' reflections that belong to the user.
 | `planned_event_id` | Encrypted planned event ID |
 | `start_time` | Date of the planned event |
 
-# SMQ (Session Measurement Questionnaires)
+## SMQ (Session Measurement Questionnaires)
 It contains the list of the SMQ results that belong to the user.
 
 | Column | Description |
@@ -100,7 +101,7 @@ It contains the list of the SMQ results that belong to the user.
 | `way_of_working` | Score for the therapist's way of working during a session |
 | `score` | SMQ's overall score |
 
-# Therapy sessions
+## Therapy sessions
 It contains the list of the dates when the therapy session occurred.
 
 | Column | Description |
@@ -108,7 +109,7 @@ It contains the list of the dates when the therapy session occurred.
 | `client_id` | Encrypted client ID who has social phobia |
 | `start_time` | Date of when the therapy session occurred |
 
-# Thought records
+## Thought records
 It contains the list of the dates when the user made thought record registrations.
 
 | Column | Description |
